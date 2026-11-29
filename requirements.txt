@@ -1,0 +1,9 @@
+jupyterlab
+ipykernel
+nflreadpy
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyarrow

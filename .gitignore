@@ -1,0 +1,4 @@
+.venv/
+.ipynb_checkpoints/ # jupyter ipynb_checkpoints 
+__pycache__/ # python cache
+.env # env vars
