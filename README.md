@@ -1,4 +1,5 @@
 # NFL_prediction
+
 NFL game winner prediction model
 Commanders Will Win Super Bowl
 ^It works I think
@@ -10,13 +11,12 @@ Commanders Will Win Super Bowl
 
 ###Feature Selection
 
-
-
 ## Getting Started
-1. CLone repo
+
+1. Clone repo
 2. create virtual env:
-    `python -m venv .venv`
-    `source .venv/bin/activate`
+   `python -m venv .venv`
+   `source .venv/bin/activate`
 3. install requirements
-    `python -m pip install --upgrade pip`
-    `python -m pip install -r requirements.txt`
+   `python -m pip install --upgrade pip`
+   `python -m pip install -r requirements.txt`
